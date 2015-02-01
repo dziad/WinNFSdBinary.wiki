@@ -1,14 +1,18 @@
 Welcome to the WinNFSdBinary wiki!
 
-1. Download binary from here [WinNFSdBinary](https://github.com/dziad/WinNFSdBinary)
+***
 
-2. Add your WinNFSd path to Windows PATH
+1. Download binary from here [WinNFSdBinary](https://github.com/dziad/WinNFSdBinary).
 
+2. Add your WinNFSd path to Windows PATH.
 
-3. Install vagrant plugin
-    $ vagrant plugin install vagrant-winnfsd
+3. Add Firewall exception for WinNFSd binary.
 
-4. Set sync_type in your config.yaml
+4. Install vagrant plugin
+    
+        $ vagrant plugin install vagrant-winnfsd
+
+5. Set sync_type in your config.yaml ( PuPHPet users ).
 
 Example:
 
@@ -28,3 +32,5 @@ Example:
        sync_type: 'nfs'
        rsync:
          auto: 'false'
+
+6. Enjoy it!
